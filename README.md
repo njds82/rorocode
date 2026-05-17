@@ -27,8 +27,6 @@ cd rorocode
 cargo build --release
 sudo cp target/release/rorocode /usr/local/bin/
 
-# Or via AUR (after publishing)
-paru -S rorocode
 ```
 
 ### Other Linux / macOS
